@@ -1,7 +1,5 @@
 #### v.2.0  
-- Migration to BlazeMeter v4 API.  
-[new BlazeMeter api-keys support](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys)  
-(old keys will be deprecated)  
+- Migration to BlazeMeter v4 API. [BlazeMeter Api-keys support](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys) (old keys will be deprecated)  
 - Ability to pass JMeter property to test session.  
 - Ability to download junit test report.  
 - Ability to download jtl report.  
