@@ -1,3 +1,6 @@
+#### v.2.1.104
+- Migrate to `blazemeter-api-client` library 
+
 #### v.2.0.92  
 - Migration to BlazeMeter v4 API. 
 - [Support for new version of BlazeMeter API-keys](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys). The old version of BlazeMeter API-keys is deprecated and NOT supported anymore! 
