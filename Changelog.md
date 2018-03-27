@@ -1,5 +1,6 @@
 #### v.2.2.* (upcoming)
 - `FIXED` - bzm-log file contains logs only from one Master
+- `FIXED` - sorting tests by name
 - `CHANGES` - update blazemeter-api-client dependency version from `1.2` to `1.8` ([changelog](https://github.com/Blazemeter/blazemeter-api-client/wiki/Changelog))
 
 #### v.2.1.104
