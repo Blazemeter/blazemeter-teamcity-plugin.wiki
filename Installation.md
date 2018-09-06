@@ -1,2 +1,0 @@
-- copy BlazeMeter.zip to `~/.BuildServer/plugins`
-- restart TeamCity;
